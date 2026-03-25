@@ -1,32 +1,77 @@
-# HTML Authentication Assignment
+# HTML Authentication System (Styled Version)
 
-This project is a simple HTML-based Authentication System created as part of my assignment.
+## 📌 Project Description
+This project is a simple authentication system created using HTML, Bootstrap 5, and custom CSS.
 
-The purpose of this project is to understand how multiple HTML pages can be connected using anchor tag redirections without using CSS or JavaScript.
+The goal of this project was to improve the UI of basic HTML pages and make them responsive across different devices.
 
-## Pages Included
+---
 
-1. login.html  
-2. register.html  
-3. forgot-password.html  
-4. reset-password.html  
-5. dashboard.html  
+## 📄 Pages Included
+1. login.html
+2. register.html
+3. forgot-password.html
+4. reset-password.html
+5. dashboard.html
 
-## Project Flow
+---
 
-- Login page redirects to Dashboard page.
-- Register page redirects back to Login page.
-- Forgot Password page redirects to Reset Password page.
-- Reset Password page redirects to Login page after updating.
-- Dashboard page has a Logout option that redirects to Login page.
+## 🔄 Project Flow
+- Login page redirects to Dashboard
+- Register page redirects to Login
+- Forgot Password page goes to Reset Password
+- Reset Password returns to Login
+- Dashboard has a Logout button
 
-## Features
+---
 
-- Pure HTML implementation
-- Proper page redirection using anchor tags
-- Structured forms 
-- No CSS and No JavaScript used
+## ✨ Features
+- Bootstrap 5 integration
+- Responsive design (mobile, tablet, desktop)
+- Custom CSS styling (colors, spacing, shadows)
+- Password visibility toggle
+- Clean and simple UI
 
-## Author
+---
 
+## 🛠️ Tech Used
+- HTML
+- CSS
+- Bootstrap 5
+
+---
+
+## 📷 Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Register Page
+![Register](screenshots/register.png)
+
+### Forgot Password
+![Forgot](screenshots/forgot-password.png)
+
+### Reset Password
+![Reset](screenshots/reset-password.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## 📂 Folder Structure
+authentication-system-styled/
+│── index.html  
+│── register.html  
+│── forgot-password.html  
+│── reset-password.html  
+│── dashboard.html  
+│── styles.css  
+│── README.md  
+└── screenshots/
+
+---
+
+## 👩‍💻 Author
 Anjali Pandey

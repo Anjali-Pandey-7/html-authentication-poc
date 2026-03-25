@@ -1,0 +1,184 @@
+/* Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+/* Variables */
+:root {
+  --primary: #0f2a4a;
+  --accent: #00c9b1;
+  --surface: #ffffff;
+  --bg: #f4f7fb;
+  --text: #0f2a4a;
+  --muted: #6b7f96;
+  --border: #d8e2ee;
+  --danger: #e84545;
+  --success: #22c55e;
+}
+
+/* Base */
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--bg);
+  margin: 0;
+}
+
+/* Background */
+.auth-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.auth-card {
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.auth-title {
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid var(--border);
+}
+
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0, 201, 177, 0.2);
+}
+
+/* Buttons */
+.btn-primary-custom {
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  padding: 10px;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+  background: var(--accent);
+}
+
+/* Links */
+.auth-link {
+  color: #0d6efd; /* Bootstrap blue */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+  color: #0b5ed7; /* darker blue on hover */
+}
+
+/* Divider */
+.auth-divider {
+  text-align: center;
+  margin: 20px 0;
+  color: var(--muted);
+}
+
+/* Password strength */
+.strength-bar {
+  height: 5px;
+  background: #ddd;
+  border-radius: 5px;
+}
+
+.strength-fill {
+  height: 100%;
+  width: 0;
+}
+
+.strength-fill.weak {
+  background: red;
+  width: 33%;
+}
+.strength-fill.medium {
+  background: orange;
+  width: 66%;
+}
+.strength-fill.strong {
+  background: green;
+  width: 100%;
+}
+
+/* Dashboard */
+.dashboard-bg {
+  background: var(--bg);
+}
+
+.card {
+  border-radius: 12px;
+}
+
+/* Dark mode */
+.dark-mode {
+  background: #121212;
+  color: white;
+}
+
+.dark-mode .auth-card {
+  background: #1e1e1e;
+}
+
+.dark-mode .form-control {
+  background: #2c2c2c;
+  color: white;
+}
+
+/* Animations */
+body {
+  animation: fade 0.4s ease;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Logo Fix */
+.brand-logo {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  border-radius: 12px;
+}
+
+.brand-logo svg {
+  width: 30px;
+  height: 30px;
+  max-width: 100%;
+  fill: white;
+}
+svg {
+  display: block;
+}
+.btn-primary {
+  border-radius: 8px;
+}
