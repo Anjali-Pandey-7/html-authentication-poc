@@ -44,19 +44,19 @@ The goal of this project was to improve the UI of basic HTML pages and make them
 ## 📷 Screenshots
 
 ### Login Page
-![Login](screenshots/login.png)
+![Login](Screenshots/login.png)
 
 ### Register Page
-![Register](screenshots/register.png)
+![Register](Screenshots/register.png)
 
 ### Forgot Password
-![Forgot](screenshots/forgot-password.png)
+![Forgot](Screenshots/forgot-password.png)
 
 ### Reset Password
-![Reset](screenshots/reset-password.png)
+![Reset](Screenshots/reset-password.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/dashboard.png)
 
 ---
 
